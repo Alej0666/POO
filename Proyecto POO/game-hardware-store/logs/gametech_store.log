@@ -1,0 +1,5 @@
+2025-10-31 10:13:00,341 INFO: GameTech Store startup [in C:\Users\User\Desktop\Proyecto_Complementaria_1\game-hardware-store\app.py:93]
+2025-10-31 10:13:17,154 INFO: GameTech Store startup [in C:\Users\User\Desktop\Proyecto_Complementaria_1\game-hardware-store\app.py:93]
+2025-10-31 10:13:41,587 INFO: GameTech Store startup [in C:\Users\User\Desktop\Proyecto_Complementaria_1\game-hardware-store\app.py:93]
+2025-10-31 10:13:42,825 INFO: GameTech Store startup [in C:\Users\User\Desktop\Proyecto_Complementaria_1\game-hardware-store\app.py:93]
+2025-10-31 10:15:04,617 WARNING: 404 error: http://127.0.0.1:5000/favicon.ico [in C:\Users\User\Desktop\Proyecto_Complementaria_1\game-hardware-store\app.py:117]
